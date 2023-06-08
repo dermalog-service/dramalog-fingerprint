@@ -1,0 +1,14 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="dramalog-fingerprint:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/dramalog_fingerprint_jar</output-path>
+    <root id="archive" name="dramalog-fingerprint.jar">
+      <element id="module-output" name="dramalog-fingerprint" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/libs/com.dermalog.afis.imagecontainer-2.5.1.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/libs/com.dermalog.afis.nistqualitycheck-1.9.0.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/libs/DermalogBiometricPassportSdk-1.16.0.2141.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/libs/DermalogCommon-1.2.0.2015.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/libs/jna-4.2.0.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/libs/mrtd-lib-2.0.1.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>

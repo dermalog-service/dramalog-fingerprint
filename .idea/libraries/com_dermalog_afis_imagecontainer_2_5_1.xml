@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="com.dermalog.afis.imagecontainer-2.5.1">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/libs/com.dermalog.afis.imagecontainer-2.5.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/com.dermalog.afis.nistqualitycheck-1.9.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/DermalogBiometricPassportSdk-1.16.0.2141.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/DermalogCommon-1.2.0.2015.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/jna-4.2.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/mrtd-lib-2.0.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
